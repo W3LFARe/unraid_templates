@@ -19,7 +19,7 @@ Documentation: https://homechart.app/docs/guides/get-homechart/self-hosted/#dock
   <Category>Productivity:</Category>
   <WebUI>http://[IP]:[PORT:3000]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/W3LFARe/unraid_templates/main/homechart/homechart.xml</TemplateURL>
-  <Icon>https://homechart.app/homechart.png</Icon>
+  <Icon>https://raw.githubusercontent.com/W3LFARe/unraid_templates/main/images/homechart-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
